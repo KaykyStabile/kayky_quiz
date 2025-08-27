@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Questionario</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <header>
+            
+            <h1>Questionario:</h1>
+
+        </header>
+                <script>
+
+                    alert("Vamos as perguntas!");
+
+                    var per1 = Number.parseInt(prompt("Quem criou o Git?\n1)Bill Gates\n2)Linus Torvalds\n3)Mark Zuckerberg\n4)Satya Nadella"));
+                    //2
+
+                    var per2 = Number.parseInt(prompt("Quando o git foi criado?\n1)2008\n2)2001\n3)1997\n4)2005"));
+                    //4
+
+                    var per3 = Number.parseInt(prompt("Qual sua função?\n1)Virtualizar máquinas\n2)Compilar programas\n3)Controlar versões de código e arquivo\n4)Gerenciar dependencias de programas"));
+                    //3
+
+                    var per4 = Number.parseInt(prompt("Qual seu tipo de versionamento?\n1)Distribuido\n2)Centralizado\n3)Local\n4)Em nuvem"));
+                    //1
+
+                    var per5 = Number.parseInt(prompt("Qual é o comando usado para salvar mudanças?\n1)Git Commit\n2)Git Save\n3)Git Push\n4)Git Backup"));
+                    //1
+
+                    var per6 = Number.parseInt(prompt("Qual comando inicia um novo repositorio Git no mesmo diretorio?\n1)Git Checkout\n2)Git Init\n3)Git Add\n4)Git Push"));
+                    //2
+                    
+                    var per7 = Number.parseInt(prompt("O que é uma branch?\n1)Um backup do código\n2)Servidor remoto\n3)Ramificação de desenvolvimento\n4)Forma de mesclar códigos"));
+                    //3
+
+                    var per8 = Number.parseInt(prompt("O que é develop?\n1)Ramificação principal\n2)Ramificação secundaria\n3)Um comando para debug de código\n4)Um tipo de repositorio"));
+                    //2
+
+                    var per9 = Number.parseInt(prompt("O que é um Merge Conflict?\n1)Erro ao renomear uma branch\n2)Excluir uma branch antiga\n3)Erro na mesclagem dos códigos\n4)Desfazer alterações locais"));
+                    //3--
+
+                    var per10 = Number.parseInt(prompt("Qual a função do Git Pull?\n1)Envia informações\n2)Cria um backup completo do projeto em numvem\n3)Atualiza infromações de outra branch\n4)Atualiza informações do arquivo"));
+                    //4
+                
+                    if (per1 == 2) {
+                        a=1;
+                    } else {
+                        a=0;
+                        document.write('Resposta certa 1: 2)Linus Torvalds<br><br>');
+                    }
+
+                    if (per2 == 4) {
+                        b=1;
+                    } else {
+                        b=0;
+                        document.write('Resposta certa 2: 4)2005<br><br>');
+                    }
+
+                    if (per3 == 3) {
+                        c=1;
+                    } else {
+                        c=0;
+                        document.write('Resposta certa 3: 3)Controlar versões de código e arquivo<br><br>');
+                    }
+                
+                    if (per4 == 1) {
+                        d=1;
+                    } else {
+                        d=0;
+                        document.write('Resposta certa 4: 1)Distribuido<br><br>');
+                    }
+
+                    if (per5 == 1) {
+                        e=1;
+                    } else {
+                        e=0;
+                        document.write('Resposta certa 5: 1)Git Commit<br><br>');
+                    }
+
+                    if (per6 == 2) {
+                        f=1;
+                    } else {
+                        f=0;
+                        document.write('Resposta certa 6: 2)Git Init<br><br>');
+                    }
+
+                    if (per7 == 3) {
+                        g=1;
+                    } else {
+                        g=0;
+                        document.write('Resposta certa 7: 3)Ramificação de desenvolvimento<br><br>');
+                    }
+
+                    if (per8 == 2) {
+                        h=1;
+                    } else {
+                        h=0;
+                        document.write('Resposta certa 8: 2)Ramificação secundaria<br><br>');
+                    }
+
+                    if (per9 == 3) {
+                        i=1;
+                    } else {
+                        i=0;
+                        document.write('Resposta certa 9: 3)Erro na mesclagem dos códigos<br><br>');
+                    }
+
+                    if (per10 == 4) {
+                        j=1;
+                    } else {
+                        j=0;
+                        document.write('Resposta certa 10: 4)Atualiza informações do arquivo<br><br>');
+                    }
+                
+                    var resposta = a+b+c+d+e+f+g+h+i+j;
+
+                    document.write("Acertos: "+resposta);
+                </script>
+    </body>
+</html>
